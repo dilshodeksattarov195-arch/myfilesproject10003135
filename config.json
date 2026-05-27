@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "sessioncalidate",
+        "uuid": 27246285,
+        "checksum": "arhy3b"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
